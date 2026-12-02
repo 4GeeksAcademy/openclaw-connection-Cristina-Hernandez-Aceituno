@@ -1,0 +1,7 @@
+# OpenClaw Connection
+
+- Se reutilizó la instancia de OpenClaw configurada en el proyecto anterior.
+- Conectamos Zapier MCP mediante mcporter y autenticación OAuth.Tuve algún problema con la autenticación por la URL.
+- Intenté conectar las aplicaciones vía GitHub pero fue más fácil vía Zapier. 
+- Configuramos las integraciones con Google Docs, Google Calendar y Telegram mediante Zapier MCP.
+- Inicialmente podíamos mandar mensajes a Telegram , crear eventos y documentos desde Github pero no podía desde Telegram, la comunicación era unidireccional. Se arrglo el problema tras varios intentos pasando la API a Github. 
